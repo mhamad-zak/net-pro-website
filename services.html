@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - NET PRO</title>
+    <meta name="description" content="Explore our Alfa and MTC internet plans, gift plans, validity, and USD recharge options.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>NET PRO</h1>
+            </div>
+            <nav>
+                <div class="hamburger" onclick="toggleMenu()">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                <ul id="nav-menu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About Us</a></li>
+                    <li><a href="services.html" class="nav-link active">Services</a></li>
+                    <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="testimonials.html" class="nav-link">Testimonials</a></li>
+                    <li><a href="faq.html" class="nav-link">FAQ</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="container">
+            <h2>Our Services & Pricing Plans</h2>
+            <div class="filters">
+                <div class="filter-group">
+                    <label>Filter by Data:</label>
+                    <select id="data-filter" onchange="filterByData()">
+                        <option value="all">All Data</option>
+                        <option value="1gb">1GB</option>
+                        <option value="7gb">7GB</option>
+                        <option value="22gb">22GB</option>
+                        <option value="44gb">44GB</option>
+                        <option value="77gb">77GB+</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label>Filter by Price:</label>
+                    <select id="price-filter" onchange="filterByPrice()">
+                        <option value="all">All Prices</option>
+                        <option value="low">Under 500,000 L.L</option>
+                        <option value="medium">500K - 1M L.L</option>
+                        <option value="high">Over 1M L.L</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <button onclick="resetFilters()" class="reset-btn">Reset Filters</button>
+                </div>
+            </div>
+            <div class="service-tabs">
+                <button class="service-tab active" onclick="showService('alfa')">Alfa</button>
+                <button class="service-tab" onclick="showService('mtc')">MTC</button>
+            </div>
+            <div id="alfa-service" class="service-content active">
+                <h3>Alfa Plans</h3>
+                <div class="subsection">
+                    <h3>Alfa Ushare Plans</h3>
+                    <div class="cards">
+                        <div class="card" data-data="5gb" data-price="medium">
+                            <i class="fas fa-wifi"></i>
+                            <h4>5.5GB</h4>
+                            <p>550,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 5.5GB Alfa Ushare Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-data="11gb" data-price="medium">
+                            <i class="fas fa-wifi"></i>
+                            <h4>11GB</h4>
+                            <p>750,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 11GB Alfa Ushare Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-data="16gb" data-price="medium">
+                            <i class="fas fa-wifi"></i>
+                            <h4>16.5GB</h4>
+                            <p>900,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 16.5GB Alfa Ushare Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card popular" data-data="22gb" data-price="high">
+                            <i class="fas fa-star"></i>
+                            <span class="popular-badge">Popular</span>
+                            <h4>22GB</h4>
+                            <p>1,100,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 22GB Alfa Ushare Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-data="33gb" data-price="high">
+                            <i class="fas fa-wifi"></i>
+                            <h4>33GB</h4>
+                            <p>1,300,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 33GB Alfa Ushare Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-data="44gb" data-price="high">
+                            <i class="fas fa-wifi"></i>
+                            <h4>44GB</h4>
+                            <p>1,750,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 44GB Alfa Ushare Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-data="55gb" data-price="high">
+                            <i class="fas fa-wifi"></i>
+                            <h4>55GB</h4>
+                            <p>2,100,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 55GB Alfa Ushare Plan" class="order-btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="subsection">
+                    <h3>Alfa Gift Plans</h3>
+                    <div class="cards">
+                        <div class="card" data-data="1gb" data-price="low">
+                            <i class="fas fa-gift"></i>
+                            <h4>1GB</h4>
+                            <p>340,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 1GB Alfa Gift Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-data="7gb" data-price="medium">
+                            <i class="fas fa-gift"></i>
+                            <h4>7GB</h4>
+                            <p>870,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 7GB Alfa Gift Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-data="22gb" data-price="high">
+                            <i class="fas fa-gift"></i>
+                            <h4>22GB</h4>
+                            <p>1,390,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 22GB Alfa Gift Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card popular" data-data="44gb" data-price="high">
+                            <i class="fas fa-star"></i>
+                            <span class="popular-badge">Popular</span>
+                            <i class="fas fa-gift"></i>
+                            <h4>44GB</h4>
+                            <p>2,020,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 44GB Alfa Gift Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card popular" data-data="77gb" data-price="high">
+                            <i class="fas fa-star"></i>
+                            <span class="popular-badge">Best Seller</span>
+                            <i class="fas fa-gift"></i>
+                            <h4>77GB</h4>
+                            <p>2,980,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 77GB Alfa Gift Plan" class="order-btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="subsection">
+                    <h3>Alfa Validity Plans</h3>
+                    <div class="cards">
+                        <div class="card" data-validity="1month" data-price="low">
+                            <i class="fas fa-calendar-alt"></i>
+                            <h4>1 Month</h4>
+                            <p>250,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 1 Month Alfa Validity" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-validity="3months" data-price="medium">
+                            <i class="fas fa-calendar-alt"></i>
+                            <h4>3 Months</h4>
+                            <p>550,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 3 Months Alfa Validity" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-validity="1year" data-price="high">
+                            <i class="fas fa-calendar-alt"></i>
+                            <h4>1 Year</h4>
+                            <p>1,200,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 1 Year Alfa Validity" class="order-btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="subsection">
+                    <h3>Alfa USD Recharge</h3>
+                    <div class="cards">
+                        <div class="card" data-usd="1" data-price="low">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h4>$1</h4>
+                            <p>110,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order $1 Alfa USD Recharge" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-usd="2" data-price="low">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h4>$2</h4>
+                            <p>210,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order $2 Alfa USD Recharge" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-usd="3" data-price="low">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h4>$3</h4>
+                            <p>320,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order $3 Alfa USD Recharge" class="order-btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div id="mtc-service" class="service-content">
+                <h3>MTC Plans</h3>
+                <div class="subsection">
+                    <h3>MTC Internet Plans</h3>
+                    <div class="cards">
+                        <div class="card" data-data="1gb" data-price="low">
+                            <i class="fas fa-wifi"></i>
+                            <h4>1GB</h4>
+                            <p>340,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 1GB MTC Internet Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-data="7gb" data-price="medium">
+                            <i class="fas fa-wifi"></i>
+                            <h4>7GB</h4>
+                            <p>870,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 7GB MTC Internet Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-data="22gb" data-price="high">
+                            <i class="fas fa-wifi"></i>
+                            <h4>22GB</h4>
+                            <p>1,390,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 22GB MTC Internet Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-data="44gb" data-price="high">
+                            <i class="fas fa-wifi"></i>
+                            <h4>44GB</h4>
+                            <p>2,020,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 44GB MTC Internet Plan" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card popular" data-data="77gb" data-price="high">
+                            <i class="fas fa-star"></i>
+                            <span class="popular-badge">Best Seller</span>
+                            <i class="fas fa-wifi"></i>
+                            <h4>77GB</h4>
+                            <p>2,980,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 77GB MTC Internet Plan" class="order-btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="subsection">
+                    <h3>MTC Validity Plans</h3>
+                    <div class="cards">
+                        <div class="card" data-validity="1month" data-price="low">
+                            <i class="fas fa-calendar-alt"></i>
+                            <h4>1 Month</h4>
+                            <p>250,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 1 Month MTC Validity" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-validity="3months" data-price="medium">
+                            <i class="fas fa-calendar-alt"></i>
+                            <h4>3 Months</h4>
+                            <p>550,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 3 Months MTC Validity" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-validity="1year" data-price="high">
+                            <i class="fas fa-calendar-alt"></i>
+                            <h4>1 Year</h4>
+                            <p>1,200,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order 1 Year MTC Validity" class="order-btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="subsection">
+                    <h3>MTC USD Recharge</h3>
+                    <div class="cards">
+                        <div class="card" data-usd="1" data-price="low">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h4>$1</h4>
+                            <p>110,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order $1 MTC USD Recharge" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-usd="2" data-price="low">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h4>$2</h4>
+                            <p>210,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order $2 MTC USD Recharge" class="order-btn">Order Now</a>
+                        </div>
+                        <div class="card" data-usd="3" data-price="low">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h4>$3</h4>
+                            <p>320,000 L.L</p>
+                            <a href="https://wa.me/96181326035?text=I want to order $3 MTC USD Recharge" class="order-btn">Order Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
